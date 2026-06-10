@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* TABLA */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+th{
+    background-color: #1b5e20; /* Verde oscuro */
+    color: white;
+    padding: 15px;
+}
+
+td{
+    padding: 15px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* Efecto cebra */
+tbody tr:nth-child(odd){
+    background-color: #ffffff;
+}
+
+tbody tr:nth-child(even){
+    background-color: #e8f5e9; /* Verde muy claro */
+}
+
+/* MENÚ FLEXBOX */
+
+.contenedor-menu{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.contenedor-menu a{
+    text-decoration: none;
+    background-color: #1b5e20;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.contenedor-menu a:hover{
+    background-color: #2e7d32;
+}
